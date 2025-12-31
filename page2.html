@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Diary</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <style> 
+        * { box-sizing: border-box; } 
+ 
+        body { 
+            margin: 0; 
+            min-height: 100vh; 
+            font-family: 'Press Start 2P', cursive; 
+            overflow: hidden; 
+            background: #d46fbe; 
+            position: relative; 
+        } 
+ 
+        body::before { 
+            content: ""; 
+            position: absolute; 
+            inset: 0; 
+            background: rgba(255, 95, 162, 0.15); 
+            z-index: 0; 
+        } 
+ 
+        /* Moving horizontal background collage (Right → Left) */ 
+        .collage-track { 
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            display: flex; 
+            gap: 20px; 
+            padding-left: 20px; 
+            height: 100vh; 
+            animation: slideLeft 40s linear infinite; 
+            z-index: 1; 
+            opacity: 0.6; 
+        } 
+ 
+        .collage-track img { 
+            height: 100vh; 
+            width: auto; 
+            object-fit: cover; 
+            border-radius: 20px; 
+            box-shadow: 6px 6px 20px rgba(0,0,0,0.5); 
+        } 
+ 
+        @keyframes slideLeft { 
+            0% { transform: translateX(0); } 
+            100% { transform: translateX(-50%); } /* scroll left */ 
+        } 
+ 
+        /* Diary content */ 
+        .diary { 
+            position: relative; 
+            z-index: 2; 
+            width: 90%; 
+            max-width: 700px; 
+            max-height: 70vh; 
+            margin: auto; 
+            margin-top: 18vh; 
+            padding: 20px; 
+            background: rgba(255,255,255,0.12); 
+            backdrop-filter: blur(25px); 
+            border-radius: 24px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5); 
+            overflow-y: auto; 
+        } 
+ 
+        .diary h2 { 
+            text-align: center; 
+            color: #d700eb; 
+            margin-bottom: 20px; 
+            text-shadow: 2px 2px rgba(0,0,0,0.6); 
+        } 
+ 
+        .diary p { 
+            font-family: Arial, sans-serif; 
+            color: #0a0a0a; 
+            font-size: 18px; 
+            font-weight: bold; 
+            line-height: 1.7; 
+            white-space: pre-line; 
+        } 
+ 
+        /* Responsive adjustments */ 
+        @media (max-width: 768px) { 
+            .collage-track img {
+                height: 60vh;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="collage-track">
+        <img src="collage1.jpeg" alt="bg1">
+        <img src="collage2.jpeg" alt="bg2">
+        <img src="collage3.jpeg" alt="bg3">
+        <img src="collage1.jpeg" alt="bg1">
+        <img src="collage2.jpeg" alt="bg2">
+        <img src="collage3.jpeg" alt="bg3">
+    </div>
+
+    <div class="diary">
+        <h2>happy new year my love!!!</h2>
+        <p>
+𝗛𝗲𝘆, 
+𝗜 𝗺𝗮𝗱𝗲 𝘁𝗵𝗶𝘀 𝗯𝗲𝗰𝗮𝘂𝘀𝗲 𝗜'𝗺 𝗻𝗼𝘁 𝘁𝗵𝗲𝗿𝗲 𝗿𝗻 
+𝗔𝗻𝗱 𝗶 𝗿𝗲𝗴𝗿𝗲𝘁 𝘁𝗵𝗮𝘁 𝗯𝘂𝘁 𝗰𝗮𝗻'𝘁 𝗵𝗲𝗹𝗽 
+𝗜𝘁 𝗵𝗮𝘀 𝗯𝗲𝗲𝗻 𝟭𝟯𝟲 𝗱𝗮𝘆𝘀 , 
+𝗖𝗿𝗮𝘇𝘆 𝗵𝗼𝘄 𝘄𝗲 𝗴𝗼𝘁 𝘁𝗵𝗶𝘀 𝗰𝗹𝗼𝘀𝗲 𝘁𝗼 𝗲𝗮𝗰𝗵 𝗼𝘁𝗵𝗲𝗿 𝗶𝗻 𝗮 𝘀𝗵𝗼𝗿𝘁 𝘁𝗶𝗺𝗲 
+𝟭𝟳 𝗮𝘂𝗴𝘂𝘀𝘁 𝟮𝟬𝟮𝟰 , 
+𝗧𝗵𝗲 𝗱𝗮𝘆 𝗶 𝗺𝗲𝘁 𝗮 𝘄𝗼𝗺𝗮𝗻 𝘄𝗵𝗼 𝗰𝗮𝗺𝗲 𝘁𝗼 𝗺𝗲 𝘀𝗼 𝘂𝗻𝗲𝘅𝗽𝗲𝗰𝘁𝗲𝗱𝗹𝘆, 
+𝗜𝘀 𝗻𝗼𝘄 𝘁𝗵𝗲 𝗹𝗼𝘃𝗲 𝗼𝗳 𝗺𝘆 𝗹𝗶𝗳𝗲. 
+𝗦𝘁𝗿𝗼𝗻𝗴𝗲𝘀𝘁 𝘆𝗲𝘁 𝘁𝗵𝗲 𝘀𝗼𝗳𝘁𝗲𝘀𝘁 𝘄𝗼𝗺𝗮𝗻 𝗜'𝘃𝗲 𝘀𝗲𝗲𝗻. 
+𝗙𝘂𝗻𝗻𝘆 𝗵𝗼𝘄 𝗹𝗶𝗳𝗲 𝗰𝗵𝗮𝗻𝗴𝗲𝘀 𝗶𝘁'𝘀 𝘄𝗮𝘆 𝗹𝗶𝗸𝗲 𝘁𝗵𝗶𝘀 
+𝗕𝗲𝗶𝗻𝗴 𝘄𝗶𝘁𝗵 𝘆𝗼𝘂 𝗺𝗮𝗸𝗲𝘀 𝗺𝗲 𝗵𝗮𝗽𝗽𝘆 𝘀𝗼 𝘀𝘁𝗮𝘆 𝘄𝗶𝘁𝗵 𝗺𝗲 𝗲𝘃𝗲𝗿𝘆 𝗱𝗮𝘆 𝗼𝗳 𝗺𝘆 𝗹𝗶𝗳𝗲 
+𝗬𝗲𝘁 𝘄𝗲 𝗮𝗿𝗲 𝗳𝗮𝗿 𝗮𝘄𝗮𝘆 𝗶 𝗵𝗼𝗽𝗲 𝗺𝘆 𝗹𝗼𝘃𝗲 𝗿𝗲𝗮𝗰𝗵𝗲𝘀 𝘁𝗼 𝘆𝗼𝘂 𝗹𝗶𝗸𝗲 𝘆𝗼𝘂𝗿 𝗹𝗼𝘃𝗲 𝗿𝗲𝗮𝗰𝗵𝗲𝘀 𝘁𝗼 𝗺𝗲. 
+𝗜 𝗹𝗼𝘃𝗲 𝘆𝗼𝘂 𝗱𝗿𝗶𝘀𝗵𝘁𝗶. 
+𝗬𝗼𝘂 𝗮𝗿𝗲 𝗮𝗹𝗽𝗵𝗮 𝗮𝗻𝗱 𝗼𝗺𝗲𝗴𝗮 𝘁𝗼 𝗺𝗲. 
+𝗛𝗔𝗣𝗣𝗬 𝗡𝗘𝗪 𝗬𝗘𝗔𝗥 !
+𝗜 𝘄𝗮𝗻𝗻𝗮 𝘀𝗲𝗲 𝗺𝗼𝗿𝗲 𝘃𝗲𝗿𝘀𝗶𝗼𝗻𝘀 𝗼𝗳 𝘆𝗼𝘂 
+𝗔𝗻𝗱 𝗺𝗮𝗸𝗲 𝘆𝗼𝘂 𝗳𝗲𝗲𝗹 𝘀𝗼 𝘀𝗽𝗲𝗰𝗶𝗮𝗹 𝗹𝗶𝗸𝗲 𝗾𝘂𝗲𝗲𝗻 
+𝗜'𝗹𝗹 𝗯𝗲 𝘆𝗼𝘂𝗿 𝗸𝗻𝗶𝗴𝗵𝘁 
+𝗜'𝗹𝗹 𝗻𝗲𝘃𝗲𝗿 𝗹𝗲𝗮𝘃𝗲 𝘆𝗼𝘂𝗿 𝘀𝗶𝗱𝗲 
+𝗜'𝗹𝗹 𝗯𝗲 𝘁𝗵𝗲𝗿𝗲 𝘄𝗵𝗲𝗻 𝘆𝗼𝘂 𝗻𝗲𝗲𝗱 𝗺𝗲 𝘁𝗵𝗲 𝗺𝗼𝘀𝘁𝘁 
+𝗦𝗼 𝘁𝗵𝗶𝘀 𝗶𝘀 𝗮𝗹𝗹 𝗶 𝘄𝗮𝗻𝘁𝗲𝗱 𝘁𝗼 𝘀𝗮𝘆 
+𝗔𝗻𝗱 𝘁𝗮𝗸𝗲 𝗰𝗮𝗿𝗲 
+       
+                      ~ 𝘄𝗶𝘁𝗵 𝗹𝗼𝘃𝗲 𝗯𝗹𝗲𝘀𝘀𝗼𝗻.
+        </p>
+    </div>
+
+</body>
+</html>
